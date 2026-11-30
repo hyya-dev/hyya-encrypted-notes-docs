@@ -3,7 +3,7 @@
 Changes to hYYa Notes: Encrypted Sync (formerly hYYa Encrypted Notes & Sync), taken from each store release's "What's New".
 **→ [Download the latest version](https://hyya.com/hyya-encrypted-notes.html)**
 
-## 1.4.3 · Android 2026-11-28 · Mac 2026-11-30
+## 1.4.3 · Android 2026-11-28 · Mac 2026-11-30 · iPhone & iPad 2026-12-01
 
 - General bug fixes and stability improvements.
 
